@@ -1,0 +1,67 @@
+.group-selection-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: auto;
+}
+
+h3 {
+  text-align: center;
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.group-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.group-card {
+  display: flex;
+  justify-content: center;
+}
+
+.group-button {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.group-button:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.group-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.predefined {
+  background-color: #cce7ff; /* Light blue for predefined groups */
+  border-color: #66b3ff;
+}
+
+.new-group {
+  background-color: #e2f7e2; /* Light green for new groups */
+  border-color: #80e080;
+}
+
+.predefined:hover {
+  background-color: #b3d9ff;
+}
+
+.new-group:hover {
+  background-color: #c8f7c8;
+}
